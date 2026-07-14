@@ -13,7 +13,7 @@ const db = mysql.createConnection({
     host: 'c237-meilan-mysql.mysql.database.azure.com',
     user: 'c237_012',
     password: 'c237012@2026!',
-    database: 'C237_012_team1_registrationapp',
+    database: 'c237_012_team4_registrationapp',
     ssl: {
          rejectUnauthorized: false
     }   
